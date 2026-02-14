@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Knows - Cute Makeup Collection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Announcement Banner -->
+    <div class="announcement-bar">
+        <p>Free Shipping On Orders Over ₱500</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <!-- Left Navigation -->
+                <ul class="nav-menu nav-left">
+                    <li><a href="new.html">NEW</a></li>
+                    <li><a href="collections.html">COLLECTIONS</a></li>
+                </ul>
+                
+                <!-- Logo Center -->
+                <div class="logo">
+                    <a href="index.html">Flower Knows</a>
+                </div>
+                
+                <!-- Right Navigation -->
+                <ul class="nav-menu nav-right">
+                    <li><a href="best-sellers.html">BEST SELLERS</a></li>
+                    <li><a href="sale.html" class="sale-link">SALE</a></li>
+                </ul>
+
+                <!-- Mobile Menu Toggle -->
+                <button type="button" class="hamburger" id="hamburger" title="Toggle navigation menu" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Slideshow Section -->
+    <section class="hero-slideshow">
+        <div class="slideshow-container">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('images/bunny-garden-all-in-gift-set.webp');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <p class="slide-badge">NEW LAUNCH</p>
+                        <h1>Introducing Bunny Dream</h1>
+                        <p class="slide-subtitle">A little romance,<br>a little magic,<br>just for you.</p>
+                        <a href="collections.html" class="btn btn-hero">SHOP NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('images/bunny-garden-6-color-makeup-pallete.webp');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <p class="slide-badge">COLLECTION</p>
+                        <h1>Bunny Garden Palette</h1>
+                        <p class="slide-subtitle">Whisper-soft apricot<br>and warm, cozy browns<br>for dreamy eyes.</p>
+                        <a href="collections.html" class="btn btn-hero">EXPLORE NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('images/bunny-garden-embossed-blush.webp');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <p class="slide-badge">NEW ARRIVALS</p>
+                        <h1>Fresh & Rosy</h1>
+                        <p class="slide-subtitle">Soft blush tones<br>for a doll-like flush<br>perfect for every day.</p>
+                        <a href="new.html" class="btn btn-hero">SEE WHAT'S NEW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <button class="slide-arrow prev" id="prevSlide">&#10094;</button>
+            <button class="slide-arrow next" id="nextSlide">&#10095;</button>
+        </div>
+
+        <!-- Slideshow Dots -->
+        <div class="slideshow-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Our most loved makeup pieces</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1: Bunny Garden Gift Set -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/bunny-garden-all-in-gift-set.webp" alt="Bunny Garden All In Gift Set">
+                    </div>
+                    <div class="product-info">
+                     <div>
+   <h3 class="product-title">bunny garden all in gift set</h3>
+                        <p class="product-description">Inspired by a classic French wardrobe… whimsical touch to your vanity.</p>
+                     </div>
+                        <div class="product-footer">
+                            <span class="product-price">₱669.00</span>
+                            <button class="btn btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: Bunny Garden Palette -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/bunny-garden-6-color-makeup-pallete.webp" alt="Bunny Garden 6 Color Makeup Palette">
+                    </div>
+                    <div class="product-info">
+                        <div>
+<h3 class="product-title">bunny garden 6 color makeup palette</h3>
+                        <p class="product-description">Whisper-soft apricot and warm, cozy browns for gentle yet unforgettable eyes.</p>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">₱35.00</span>
+                            <button class="btn btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Bunny Garden Lip Cream -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/bunny-garden-cloud-lip-cream.webp" alt="Bunny Garden Cloud Lip Cream">
+                    </div>
+                    <div class="product-info">
+                        <div>
+<h3 class="product-title">Bunny Garden Cloud Lip Cream</h3>
+                        <p class="product-description">Cocoa brown weightless lip cream — cozy and softly magical.</p>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">₱20.00</span>
+                            <button class="btn btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-center">
+                <a href="collections.html" class="btn btn-secondary">View All Collections</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Flower Knows</h4>
+                    <p>Whimsical makeup for dreamers</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="new.html">New Arrivals</a></li>
+                        <li><a href="best-sellers.html">Best Sellers</a></li>
+                        <li><a href="sale.html">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <p>Instagram | TikTok | Facebook</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Flower Knows. Made with 💕</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
